@@ -1,0 +1,19 @@
+{
+  "name": "ethusdt-perp-grid-bot",
+  "version": "1.0.1",
+  "description": "ETHUSDT perpetual grid + martingale + scalp bot for Binance Futures (pm2 ready) - with user data websocket",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js"
+  },
+  "author": "copilot",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "binance-futures-connector": "^1.6.0",
+    "dotenv": "^16.0.0",
+    "fs-extra": "^11.1.1",
+    "winston": "^3.8.2",
+    "ws": "^8.13.0"
+  }
+}
